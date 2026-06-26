@@ -47,8 +47,5 @@ public class Calculos {
     public void Deposito(double num01, double tot){
         setTotal(this.getTotal() + this.getNumero01());
     }
-    
-    public void Saldo(double tot){
-        setTotal(this.getTotal());
-    }
+
 }

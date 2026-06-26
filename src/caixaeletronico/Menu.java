@@ -57,7 +57,7 @@ public class Menu {
                calc.Deposito(num1, tot);
             break;
             case 3:
-               calc.Saldo(tot);
+               calc.getTotal();
                saida = "Seu saldo é: " + calc.getTotal();
                io.SaidaDados(saida); 
             break;
