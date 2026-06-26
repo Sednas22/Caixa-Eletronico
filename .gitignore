@@ -1,0 +1,13 @@
+# Java
+*.class
+
+# NetBeans
+build/
+nbproject/private/
+
+# VS Code
+.vscode/
+
+# compilação
+bin/
+out/
